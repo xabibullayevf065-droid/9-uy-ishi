@@ -1,0 +1,77 @@
+h1{
+text-align: center;
+color: blue;
+}
+.box{
+    width: 80%;
+    background-color: rgb(248, 250, 251);
+    padding: 0px 0px;
+    border-radius: 20px;
+    border: 1px solid rgb(196, 195, 195);     
+}
+p{
+    padding: 20px;
+}
+.main{
+    width: 80%;
+    background-color: rgb(248, 250, 251);
+    padding: 0px 0px;
+    border-radius: 20px;
+    border: 1px solid rgb(196, 195, 195);     
+}
+h2{
+    color: green;
+}
+.water{
+    width: 80%;
+    background-color: rgb(248, 250, 251);
+    padding: 0px 0px;
+    border-radius: 20px;
+    border: 1px solid rgb(196, 195, 195);     
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    
+}
+table,th,td{
+    border: 1px solid grey ;
+    padding: 15px;
+    
+}
+
+.div{
+    width: 80%;
+    background-color: rgb(248, 250, 251);
+    padding: 0px 0px;
+    border-radius: 20px;
+    border: 1px solid rgb(196, 195, 195);     
+}
+img{
+    border-radius: 4px;
+    padding: 10px;
+}
+.css{
+    width: 80%;
+    background-color: rgb(248, 250, 251);
+    padding: 0px 0px;
+    border-radius: 20px;
+    border: 1px solid rgb(196, 195, 195);     
+}
+input{
+    border: 2px solid black;
+border-radius: 5px;
+padding: 10px 25px;
+}
+select{
+    border: 2px solid black;
+    border-radius: 4px;
+    padding: 10px 25px;
+}
+button{
+    background-color: rgb(54, 54, 211);
+}
+
+
+
